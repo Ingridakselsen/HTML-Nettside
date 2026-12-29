@@ -1,0 +1,251 @@
+.header-container-underside {
+  background-color: rgb(251, 241, 228);
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  padding-top: 1%;
+  padding-left: 4%;
+  padding-bottom: 1%;
+  margin: 0%;
+
+  @media (max-width: 768px) {
+    padding-right: 10%;
+    padding-left: 10%;
+    padding-bottom: 5%;
+    padding-top: 5%;
+    flex-direction: column;
+  }
+}
+
+.tilbake-navigasjon {
+  display: flex;
+  align-items: center;
+  gap: 30%;
+
+  @media (max-width: 768px) {
+    gap: 5%;
+  }
+}
+
+.tilbake {
+  font-weight: bold;
+
+  @media (max-width: 768px) {
+    font-size: 18px;
+  }
+}
+
+.content-container {
+  margin-left: 20%;
+  margin-right: 30%;
+  margin-top: 7%;
+
+  @media (max-width: 768px) {
+    margin-left: 7%;
+    margin-right: 7%;
+    margin-top: 20%;
+    margin-bottom: 30%;
+  }
+}
+
+.side-overskrift {
+  font-size: 50px;
+
+  @media (max-width: 768px) {
+    font-size: 40px;
+    margin-bottom: 5%;
+  }
+}
+
+.ingress {
+  margin-top: 3%;
+  margin-bottom: 3%;
+  font-size: 20px;
+
+  @media (max-width: 768px) {
+    font-size: 23px;
+    margin-bottom: 5%;
+  }
+}
+
+.prosjekt-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  width: 100%;
+  font-weight: 700;
+  margin-top: 2%;
+  margin-bottom: 12%;
+
+  @media (max-width: 768px) {
+    font-size: 0.7rem;
+    margin-top: 3%;
+    margin-bottom: 20%;
+  }
+}
+
+.brodtekst {
+  @media (max-width: 768px) {
+    font-size: 18px;
+    line-height: 180%;
+  }
+}
+
+.skisserStrale1 {
+  display: flex;
+  justify-content: space-between; /* Fordel bildene jevnt */
+  align-items: flex-start;
+  gap: 0%;
+  width: 100%; /* slik at containeren fyller samme bredde som teksten */
+  box-sizing: border-box;
+}
+
+.skisserStrale1 img {
+  max-width: 25%; /* sikrer at bilder skaleres inne i sin flexplass */
+  height: auto; /* bevar proporsjoner */
+  flex: 1; /* alle bildene tar like stor plass */
+  object-fit: contain; /* ingen beskjæring */
+}
+
+.skisserStrale2 {
+  display: flex;
+  gap: 10%;
+
+  @media (max-width: 768px) {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    gap: 5%; /* juster hvis du vil ha mer/mindre mellomrom */
+    box-sizing: border-box;
+    align-items: flex-end;
+  }
+}
+
+.skisserStrale2 img {
+  @media (max-width: 768px) {
+    width: 47%; /* slik at to bilder får plass i tekstbredden */
+    max-width: 47%; /* hindrer overstrekking */
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.alpakkaScreenshots {
+  display: flex;
+  flex-direction: row;
+  gap: 10%;
+}
+
+.youtube-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  max-width: 100%;
+  height: auto;
+}
+
+.prototyper-fokus {
+  display: flex;
+  gap: 100px;
+  max-width: 100%; /* 🔑 Hindrer overflyt */
+  box-sizing: border-box; /* 🔑 Tar med padding i totalbredde */
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.prototyper-fokus img {
+  max-width: 60%;
+  height: auto; /* Bevar proporsjoner */
+  max-height: 200px;
+  object-fit: contain;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+  }
+}
+
+.ferdig-fokus {
+  display: flex;
+  gap: 50px;
+  max-width: 100%; /* 🔑 Hindrer overflyt */
+  box-sizing: border-box; /* 🔑 Tar med padding i totalbredde */
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.ferdig-fokus img {
+  max-width: 60%;
+  height: auto; /* Bevar proporsjoner */
+  max-height: 260px;
+  object-fit: contain;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+  }
+}
+
+.F99_pictures {
+  display: flex;
+  justify-content: space-between; /* eller center, avhengig av ønsket layout */
+  align-items: center;
+  gap: 2%; /* mellomrom mellom bilder */
+  width: 100%; /* fyll hele tekstområdet */
+  box-sizing: border-box;
+}
+
+.F99_pictures img {
+  height: auto;
+  object-fit: contain;
+}
+
+/* De to ytterste bildene */
+.F99_pictures img:first-child,
+.F99_pictures img:last-child {
+  flex: 1;
+  max-width: 39%; /* større bredde */
+}
+
+/* Midterste bildet (pilen) */
+.F99_pictures img:nth-child(2) {
+  flex: 0 0 auto;
+  max-width: 15%; /* mindre bredde */
+}
+
+.bruktbod {
+  display: flex;
+  max-width: 100%; /* 🔑 Hindrer overflyt */
+  box-sizing: border-box; /* 🔑 Tar med padding i totalbredde */
+  justify-content: flex-start;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.bruktbod img {
+  max-height: 300px;
+  flex: 1;
+  height: auto; /* Bevar proporsjoner */
+  object-fit: contain;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+  }
+}

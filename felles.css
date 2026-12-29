@@ -1,0 +1,107 @@
+body {
+  font-family: "Rubik", sans-serif;
+  margin: 0%;
+  color: rgb(43, 27, 18);
+}
+
+.content-container {
+  margin-bottom: 10%;
+  margin-top: 7%;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(43, 27, 18);
+}
+
+a:visited {
+  color: rgb(43, 27, 18);
+}
+
+.tekstUnderBilde {
+  color: grey;
+  font-style: italic;
+  font-size: small;
+
+  @media (max-width: 768px) {
+    font-size: 1rem;
+  }
+}
+
+.footer-container {
+  background-color: rgb(251, 241, 228);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 2% 5%;
+  text-align: center;
+}
+
+.madeBy {
+  flex: 1;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.contactinfo {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.contactinfo a {
+  font-size: 1rem;
+}
+
+.contactLinks {
+  display: flex;
+  gap: 30px;
+}
+
+/* --- Hover-effekt for sosiale medier-ikoner --- */
+.contactLinks a i {
+  transition: color 0.1s ease;
+  color: black; /* standardfarge */
+}
+
+/* Alle ikonene blir blå ved hover */
+.contactLinks a:hover i {
+  color: #0066ff; /* fin LinkedIn-blå */
+}
+
+/* Hover-effekt for e-postadresse */
+.contactinfo a:hover {
+  color: #0066ff; /* samme blåfarge som ikonene */
+  transition: color 0.1s ease;
+}
+
+/* 📱 Responsiv versjon for mobil */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 30px;
+  }
+
+  .madeBy {
+    text-align: center;
+  }
+
+  .contactinfo {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .contactLinks {
+    justify-content: center;
+  }
+}

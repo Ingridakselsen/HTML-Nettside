@@ -1,0 +1,169 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.header-container-forside {
+  position: relative; /* nødvendig for at .scroll-down skal forholde seg til headeren */
+  background-color: rgb(251, 241, 228);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 7%;
+  padding-bottom: 7%;
+  padding-left: 13%;
+  padding-right: 13%;
+  gap: 10%;
+  margin: 0;
+  height: 65vh;
+
+  @media (max-width: 768px) {
+    padding-top: 0vh;
+    padding-right: 10vw;
+    padding-left: 10vw;
+    height: 85vh;
+    flex-direction: column;
+    align-items: flex-start; /* viktig: flytter alt til venstre */
+    justify-content: flex-start;
+    gap: 5vh;
+  }
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.overskriftForsteLinje {
+  font-size: 70px;
+  margin-bottom: 0%;
+  font-weight: bold;
+
+  @media (max-width: 768px) {
+    font-size: 50px;
+    margin-bottom: 2%;
+    margin-top: 30%;
+  }
+}
+
+.overskriftAndreLinje {
+  font-size: 40px;
+  margin-bottom: 17%;
+  margin-top: 5%;
+  font-weight: lighter;
+
+  @media (max-width: 768px) {
+    font-size: 3.5vh;
+    margin-bottom: 0%;
+  }
+}
+
+.portrett {
+  width: 250px;
+
+  @media (max-width: 768px) {
+    width: 30vh;
+  }
+}
+
+.space-over-prosjekter {
+  height: 60px;
+
+  @media (max-width: 768px) {
+    height: 0px;
+  }
+}
+
+.projects {
+  margin-left: 13%;
+  margin-bottom: 0%;
+
+  font-size: xx-large;
+  font-weight: bold;
+
+  @media (max-width: 768px) {
+    font-size: 11vw;
+    margin-left: 10%;
+    margin-top: 30%;
+    margin-bottom: 10%;
+  }
+}
+
+.linker {
+  display: flex;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.forstePaLinje {
+  margin-left: 13%;
+  margin-top: 5%;
+  margin-right: 5%;
+  margin-bottom: 5%;
+
+  @media (max-width: 768px) {
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-bottom: 20%;
+  }
+}
+
+.andrePaLinje {
+  margin-left: 5%;
+  margin-top: 5%;
+  margin-right: 13%;
+  margin-bottom: 5%;
+
+  @media (max-width: 768px) {
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-bottom: 20%;
+  }
+}
+
+.forstePaLinje,
+.andrePaLinje {
+  flex: 1;
+}
+
+.overskrift-link {
+  font-weight: bold;
+  font-size: 22px;
+
+  @media (max-width: 768px) {
+    font-size: 28px;
+    margin-top: 8%;
+    margin-bottom: 0%;
+  }
+}
+
+.brodtekstForside {
+  @media (max-width: 768px) {
+    font-size: 18px;
+    line-height: 170%;
+  }
+}
+
+.les-mer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 9px;
+  font-weight: 500;
+  color: #0066ff; /* samme blåfarge som ikonene */
+
+  @media (max-width: 768px) {
+    font-size: 18px;
+  }
+}
+
+.les-mer i {
+  transition: transform 0.25s ease;
+}
+
+.les-mer:hover i {
+  transform: translateX(5px);
+}
